@@ -9,6 +9,6 @@
   - Manage downtime and instance failure
   - Scaling in and out
 
-Kubernetes vs Service Fabric
+# Kubernetes vs Service Fabric
 - SF only runs Linux experiment as of now. 
 - Kubernetes is container only.
