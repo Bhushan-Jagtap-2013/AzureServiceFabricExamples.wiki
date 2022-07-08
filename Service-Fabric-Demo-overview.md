@@ -7,9 +7,11 @@ Different programming models in SF:
 1. Containers
 
 
-### Demo Overview
+# Service overview in Demo
 We will create three services
 - Web server (API)
 - Product catalog service
 - Checkout service
 - User service (Actors)
+
+# Installing Service Fabric
