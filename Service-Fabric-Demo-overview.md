@@ -18,3 +18,5 @@ We will create three services
 - Install in public cloud
 - Install in developer workstation
 - Install on owned machines
+
+Go to visual studio installer and modify installer to install service fabric tools component.
