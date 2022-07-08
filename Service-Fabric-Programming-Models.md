@@ -12,3 +12,4 @@ We will create three services
 - Web server (API)
 - Product catalog service
 - Checkout service
+- User service (Actors)
