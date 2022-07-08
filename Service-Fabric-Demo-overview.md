@@ -7,7 +7,7 @@
 1. Containers
 
 
-# Service overview in Demo
+# Microservice overview in Demo
 We will create three services
 - Web server (API)
 - Product catalog service
