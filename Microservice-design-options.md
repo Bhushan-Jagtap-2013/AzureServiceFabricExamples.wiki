@@ -19,6 +19,8 @@
 - SF recovers failed nodes in 10 to 15 seconds vs Kubernetes takes 5 minutes.
 - Cost of both system is same.
 
+# Azure Functions
+
 We can write microservice with **Azure Functions** as well.
 - React to external events
 - Can be called as REST service
