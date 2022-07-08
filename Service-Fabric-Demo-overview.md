@@ -19,4 +19,6 @@ We will create three services
 - Install in developer workstation
 - Install on owned machines
 
-Go to visual studio installer and modify installer to install service fabric tools component.
+# Install Dependencies  
+- Visual studio service fabric tools
+- Service fabric SDK
