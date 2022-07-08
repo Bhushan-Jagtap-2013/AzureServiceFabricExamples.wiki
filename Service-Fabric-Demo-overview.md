@@ -15,3 +15,6 @@ We will create three services
 - User service (Actors)
 
 # Installing Service Fabric
+- Install in public cloud
+- Install in developer workstation
+- Install on owned machines
