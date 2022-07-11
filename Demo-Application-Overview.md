@@ -16,9 +16,18 @@
 
 # Installing Service Fabric
 - Install in public cloud using web platform installer.
+
+# Product catalog service
+- Store information about product in entity calls with few fields.
 - Install in developer workstation
 - Install on owned machines
-
+- Desing approach
+   - One DB instance for all service
+     - Sigle point of failure - SPOF
+     - Scalability issues
+     - No ownership division between services
+     - hard to add/change withough refactoring other services.
+     - Breaks independency services concept.
 # Install Dependencies  
 - Visual studio service fabric tools
 - Service fabric SDK
