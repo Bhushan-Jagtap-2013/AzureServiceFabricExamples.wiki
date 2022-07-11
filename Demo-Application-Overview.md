@@ -13,3 +13,12 @@
      - Pluggable communication model - http, costume http
      - Access to reliable storage - Shared state
      - Simple programming model
+
+# Installing Service Fabric
+- Install in public cloud using web platform installer.
+- Install in developer workstation
+- Install on owned machines
+
+# Install Dependencies  
+- Visual studio service fabric tools
+- Service fabric SDK
