@@ -1,0 +1,7 @@
+# Service fabric programming models
+1. Reliable services - Kind of console application.
+   - Stateless
+   - Stateful
+1. Reliable actors
+1. Guest executables - Port existing applications
+1. Containers
