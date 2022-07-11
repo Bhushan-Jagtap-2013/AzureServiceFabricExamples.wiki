@@ -7,22 +7,10 @@
 1. Containers
 
 # Service Lifecycle
-Azure service fabric runtime         Service Instance
-(Run exe and register service)           |
-| Create instance                        |
-| Initialize                             |
-| ----------Ask to create listeners ->   |
-| <-- Lister list -----------------------|
-| 
-|
-| for each listener
-| call open method
-|------------------ Open () ------------>|
-|----------------Run Async() ----------->|
-|
-| ------- DO THE WORK--------------------|
-|
-| **Shutdown**
-| Cancel the token
-| Close the listeners ------------------>|
-| destroy the class instance.
+**Initialization**
+- Create service instance and then ask to create listeners and gets the list back. Call Open() on each lister and then call RunAsync() with Cancellation Token.
+
+**Termination**
+- Cancels the token then close all the listeners. Destroy the class instance. 
+
+Fail to honor cancellation will lead to service being reported as unhealthy and scaling issues. 
