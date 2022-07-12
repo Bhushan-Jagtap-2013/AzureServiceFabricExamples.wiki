@@ -14,3 +14,6 @@
 - Cancels the token then close all the listeners. Destroy the class instance. 
 
 Fail to honor cancellation will lead to service being reported as unhealthy and scaling issues. 
+
+# Local Storage
+- Provides replicated local storage.
