@@ -17,3 +17,4 @@ Fail to honor cancellation will lead to service being reported as unhealthy and 
 
 # Local Storage
 - Provides replicated local storage.
+- Need reference to IReliableStateManager
