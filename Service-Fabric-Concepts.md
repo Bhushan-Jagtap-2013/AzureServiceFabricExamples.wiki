@@ -20,5 +20,6 @@ Fail to honor cancellation will lead to service being reported as unhealthy and 
 - Need reference to IReliableStateManager
 
 # Generic questions
-Where to find port for running service?
-ServiceMenifest.xml -> Endpoint
+- Where to find port for running service?
+
+    ServiceMenifest.xml -> Endpoint
