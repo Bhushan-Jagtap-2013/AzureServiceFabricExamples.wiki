@@ -23,3 +23,7 @@ Fail to honor cancellation will lead to service being reported as unhealthy and 
 - Where to find port for running service?
 
     ServiceMenifest.xml -> Endpoint
+
+# Communication between service fabric services
+- Never assume service location and request location from SF runtime
+- Out of the box protocol options are: 1. WCF 2. HTTP 3. Service Remoting.
