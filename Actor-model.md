@@ -9,3 +9,13 @@ Actor
    * Code - reliable services
    * State - Reliable state
    * Mailboxes - service remoting
+- SF provides support for actor model
+- Mutiple actors can run parallelly, but one actor processes messages sequentially.
+
+- Actor is created when first time call is made to actor runtime.
+
+- Actor can be something like user. Each one will have its won state, lifecycle and scale (can be moved around in SF instances).
+- Each actor will have actor id. This will provide context information for tasks such as logging details, communicate with external data providers, any other context.
+- Actor id provides concurrency
+- Need to decide on what should actor type. For each actor type there will be one actor instance. if there are too many actor instances it will put pressure on system. e.g., one user one actor. If there are two less actors, then it will cause a starvation as one actor can process one request.
+
