@@ -4,4 +4,20 @@
 - Azure CLI
 
 # Application Package
-- <ApplicationName>\pkg\Debug
+-  [ApplicationName]\pkg\Debug
+
+# Deployment steps
+Connet, Test, Upload, Register, Create Instance
+
+# Commands
+> Connect-ServiceFabricCluster
+> Test-ServiceFabricApplicationPackage - ApplicationPackagePath [Path]
+
+Now we need to connect to image store using connection string and upload the package. Get the connection string from cluster manifest file.
+> $clusterManifest = Get-ServiceFabricCLusterManifest
+> $connectionString = Get-ImageStoreConnectionStringFromClusterManifest -CLusterManifest $clusterManifest
+> Copy-ServiceFabricApplicationPackage -ApplicationPcakgePath [] - ApplicationPackagePathInImageStore [] -ImageStoreConenctionString []
+> Register-ServiceFabricApplicationType - ApplicationPathInImageStore []
+> New-ServiceFabricApplication -ApplicationName "fabric:/[YourAppName]"  -AppliocationTypeName [] -ApplicationTypeVersion [Check the cluster for this number]
+
+# Upgrade application
