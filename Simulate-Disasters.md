@@ -1,0 +1,2 @@
+- Shutdown node using service fabric reboot option.
+- Microsoft Chaos service
