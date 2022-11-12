@@ -18,4 +18,4 @@ Actor
 - Each actor will have actor id. This will provide context information for tasks such as logging details, communicate with external data providers, any other context.
 - Actor id provides concurrency
 - Need to decide on what should be actor type. For each actor type there will be one actor instance. if there are too many actor instances it will put pressure on system. e.g., one user one actor. If there are two less actors, then it will cause a starvation as one actor can process one request.
-
+- Actor state management: Only allow single key value store and its already initialized.
