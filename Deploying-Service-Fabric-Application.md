@@ -27,3 +27,8 @@ Everything is same except last step of upgrade instead of install
 
 > Start-ServiceFabricApplicationUpgrade -ApplicationName [] -ApplicationTypeVersion [] -FailureAction [Rollback/Manual] -Monitored
 > Get-ServiceFabricApplicationUpgrade -ApplicationName []
+
+# Remove Application
+Remove application instance and them type
+> Remove-ServiceFabricApplication -ApplicaitonName [] - Force
+> Unregister-ServiceFabricApplicationType -ApplicationTypeName [] - ApplciationTypeVersion [] -Force
