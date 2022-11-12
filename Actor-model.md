@@ -19,3 +19,9 @@ Actor
 - Actor id provides concurrency
 - Need to decide on what should be actor type. For each actor type there will be one actor instance. if there are too many actor instances it will put pressure on system. e.g., one user one actor. If there are two less actors, then it will cause a starvation as one actor can process one request.
 - Actor state management: Only allow single key value store and its already initialized.
+- Actor state management handles automatic transaction management.
+- state reliability and scalability options. 
+- What can be stored in actor state?
+  - Class with public constructor with no parameters
+  - Array or concrete type in collections
+  - Use commonly known data types
