@@ -1,1 +1,0 @@
-Location: In visual studio, go to application, then ApplicationPackageRoot, then ApplicationMenifest.xml
