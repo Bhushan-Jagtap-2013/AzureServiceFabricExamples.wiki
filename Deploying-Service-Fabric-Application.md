@@ -16,6 +16,7 @@ Connet, Test, Upload, Register, Create Instance
 Now we need to connect to image store using connection string and upload the package. Get the connection string from cluster manifest file.
 > $clusterManifest = Get-ServiceFabricCLusterManifest
 > $connectionString = Get-ImageStoreConnectionStringFromClusterManifest -CLusterManifest $clusterManifest
+
 > Copy-ServiceFabricApplicationPackage -ApplicationPcakgePath [] - ApplicationPackagePathInImageStore [] -ImageStoreConenctionString []
 > Register-ServiceFabricApplicationType - ApplicationPathInImageStore []
 > New-ServiceFabricApplication -ApplicationName "fabric:/[YourAppName]"  -AppliocationTypeName [] -ApplicationTypeVersion [Check the cluster for this number]
