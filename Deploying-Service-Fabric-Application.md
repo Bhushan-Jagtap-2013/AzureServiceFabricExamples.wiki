@@ -21,3 +21,9 @@ Now we need to connect to image store using connection string and upload the pac
 > New-ServiceFabricApplication -ApplicationName "fabric:/[YourAppName]"  -AppliocationTypeName [] -ApplicationTypeVersion [Check the cluster for this number]
 
 # Upgrade application
+Connet, Test, Upload, Register, *Upgrade*
+
+Everything is same except last step of upgrade instead of install
+
+> Start-ServiceFabricApplicationUpgrade -ApplicationName [] -ApplicationTypeVersion [] -FailureAction [Rollback/Manual] -Monitored
+> Get-ServiceFabricApplicationUpgrade -ApplicationName []
