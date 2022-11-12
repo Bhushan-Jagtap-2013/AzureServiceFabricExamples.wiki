@@ -10,3 +10,4 @@ Location: In visual studio, go to application, then ApplicationPackageRoot, then
 How to change parameter values?
 - Go to ApplicationParameter section in ECommerce application
 - This folder contains the parameter values. Change those to whatever you like. e.g. Local.5node.xml
+- We can provide a key to select which partition to connect to using inter service communication.
