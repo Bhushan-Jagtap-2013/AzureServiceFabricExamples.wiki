@@ -41,3 +41,5 @@ Remove application instance and them type
 > Unregister-ServiceFabricApplicationType -ApplicationTypeName [] - ApplciationTypeVersion [] -Force
 
 # Continuous Integration with Azure Pipeline
+- Connect to SF cluster using Azure Dev repo by going to service connection in repo setting
+- Use Azure YAML pipeline to define your build and deploy configuration
