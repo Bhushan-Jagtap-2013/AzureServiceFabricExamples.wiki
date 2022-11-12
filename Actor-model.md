@@ -25,3 +25,12 @@ Actor
   - Class with public constructor with no parameters
   - Array or concrete type in collections
   - Use commonly known data types
+
+State storage options
+- Persisted - default. replicate to 3 replicas.
+- Volatile - replicate but only in memory. Faster.
+- No persistent - non replicated and non-reliable. 
+
+Performance optimizations:
+- Every operation on state will be serialized at class level and replicated over network. So, there is a performance cost. Solution -> break it into small values.
+- Use fixed (predictable) number of actors. - Reuse the actors. Delete actor to release stored metadata.
