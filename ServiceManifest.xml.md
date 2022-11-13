@@ -1,1 +1,2 @@
 - CodePackage specifies the code to execute.
+- Endpoints specifies the public service endpoints.
