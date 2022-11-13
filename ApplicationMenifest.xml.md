@@ -13,6 +13,5 @@ How to change parameter values?
 - We can provide a key to select which partition to connect to using inter service communication.
 
 
-
-
+Field information
 - ServiceManifestImport specifies the service manifest location.
