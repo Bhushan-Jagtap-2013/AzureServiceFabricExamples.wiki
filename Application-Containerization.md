@@ -19,3 +19,8 @@ Service Fabric container advantages:
 6. Container security credentials
 7. Container networking modes.
 8. Run service fabric application and container together in single cluster.
+
+# Preparing environment
+- Docker desktop
+- Account on hub.docker.com for storing docker image
+- Service Fabric cluster
