@@ -26,4 +26,4 @@ Service Fabric container advantages:
 - Service Fabric cluster
 
 # Storage with container
-- We can mount external storage like Azure Storage File Share using Docker Volume Driver
+- We can mount external storage like Azure Storage File Share Volume using Docker Volume Driver
