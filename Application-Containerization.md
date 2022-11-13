@@ -24,3 +24,6 @@ Service Fabric container advantages:
 - Docker desktop
 - Account on hub.docker.com for storing docker image
 - Service Fabric cluster
+
+# Storage with container
+- We can mount external storage like Azure File Share using Docker Volume Driver
