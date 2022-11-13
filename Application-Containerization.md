@@ -17,4 +17,5 @@ Service Fabric container advantages:
 4. Container to container discovery
 5. Application configuration
 6. Container security credentials
-7. Container networking modes etc.
+7. Container networking modes.
+8. Run service fabric application and container together in single cluster.
