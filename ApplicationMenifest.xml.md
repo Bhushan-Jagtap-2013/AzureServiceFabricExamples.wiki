@@ -15,3 +15,4 @@ How to change parameter values?
 
 Field information
 - ServiceManifestImport specifies the service manifest location.
+- ContainerHostPolicies - Specifies port and storage volumes mapped.
