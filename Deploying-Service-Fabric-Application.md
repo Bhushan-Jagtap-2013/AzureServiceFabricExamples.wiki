@@ -43,3 +43,6 @@ Remove application instance and them type
 # Continuous Integration with Azure Pipeline
 - Connect to SF cluster using Azure Dev repo by going to service connection in repo setting
 - Use Azure YAML pipeline to define your build and deploy configuration
+
+# Create new pipeline
+- Click on add new pipeline and connect to repository. Provide YML file location.
