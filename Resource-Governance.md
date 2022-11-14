@@ -7,3 +7,6 @@ On containers available limits are:
 - Memory (limit, swap, reservations)
 - IOps limits (read/write)
 - and more Docker supported limits
+
+
+In ApplicationMenifest.xml add ServicePackageResourceGovernancePolicy tag. Or ResourceGovernancePolicy with CodePackageRef.
